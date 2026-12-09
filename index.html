@@ -1,33 +1,249 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset=""UTF-8">
-        <meta name=""viewport"
-        content=""width=device-width,initial-scale=1.0">
-        <title>sweet crumbs</title>
-        <link rel="stylesheet" href="css/style.css">
-        <script src="js/script.js" defer></script>
-    </head>
-    <body>
-        <div class="box">
-        <header class="header">
-            <nav class="navbar">
-                <h2 class="logo">sweet cravings🧁</h2>
-                <ul class="nav-links">
-                    <li><a href="#home">home</a></li>
-                    <li><a href="#about">about</a></li>
-                    <li><a href="#products">products</a></li>
-                    <li><a href="#contact">contact</a></li>
-                    <li><a href="#pricing">pricing</a></li>
-                </ul>
-                <div class="nav-buttons">
-                <button id="cartbtn">🛒cart(<span id="cartcount">0
-                </span>)
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>sweet cravings</title>
+
+    <link rel="stylesheet"
+     href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+
+    <!-- 1. HEADER -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">🧁 sweet cravings</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#find">Find Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div>
+                <button id="cartBtn">
+                    🛒 Cart (<span id="cartCount">0</span>)
                 </button>
-                <button id="themebtn">🌙darkmode</button>
-                </div>
-            </nav>
-        </header>
+
+                <button id="themeBtn">🌙</button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- 2. HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+            <h1>Welcome to <span>BakeBloom</span></h1>
+
+            <h2>Freshly Baked. Always Delicious.</h2>
+
+            <p>Cakes, Cupcakes, Cookies and more...</p>
+
+            <a href="#products" class="btn">Order Now →</a>
         </div>
-    </body>
+
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600"
+             alt="Chocolate Cake">
+
+    </section>
+
+
+    <!-- 3. ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <div>
+            <h2>About <span>Our Bakery</span></h2>
+
+            <p>
+                BakeBloom is a small bakery made with love.
+                We serve fresh cakes, cookies and more
+                for every occasion.
+            </p>
+        </div>
+
+        <div>
+            <h3>Why Choose Us?</h3>
+
+            <ul>
+                <li>Freshly Baked Products</li>
+                <li>Best Quality Ingredients</li>
+                <li>Affordable Prices</li>
+                <li>Homemade Taste</li>
+            </ul>
+        </div>
+
+    </section>
+
+
+    <!-- 4. PRODUCTS SECTION -->
+    <section class="products" id="products">
+
+        <h2>Our <span>Products</span></h2>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400">
+                <h3>Chocolate Cake</h3>
+                <p>₹500</p>
+                <button onclick="addCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=400">
+                <h3>Cupcakes</h3>
+                <p>₹80</p>
+                <button onclick="addCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400">
+                <h3>Cookies</h3>
+                <p>₹120</p>
+                <button onclick="addCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400">
+                <h3>Donuts</h3>
+                <p>₹140</p>
+                <button onclick="addCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=400">
+                <h3>Pastry</h3>
+                <p>₹100</p>
+                <button onclick="addCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo- strawberry?w=400">
+                <h3>Strawberry Cake</h3>
+                <p>₹550</p>
+                <button onclick="addCart()">Add to Cart</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 5. PRICING SECTION -->
+    <section class="pricing" id="pricing">
+
+        <h2>Our <span>Pricing Plans</span></h2>
+
+        <table>
+            <tr>
+                <th>Cake Size</th>
+                <th>Price</th>
+            </tr>
+
+            <tr>
+                <td>Small (0.5 Kg)</td>
+                <td>₹250</td>
+            </tr>
+
+            <tr>
+                <td>Medium (1 Kg)</td>
+                <td>₹450</td>
+            </tr>
+
+            <tr>
+                <td>Large (2 Kg)</td>
+                <td>₹800</td>
+            </tr>
+        </table>
+
+    </section>
+
+
+    <!-- 6. FIND US / WATCH US -->
+    <section class="find" id="find">
+
+        <div>
+            <h2>Find <span>Us</span></h2>
+
+            <p>Visit our bakery location.</p>
+
+            <iframe
+                src="https://maps.google.com/maps?q=Vijayawada&t=&z=13&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+        </div>
+
+        <div>
+            <h3>Watch Our Story</h3>
+
+            <iframe
+                src="https://www.youtube.com/embed/ScMzIvxBSi4"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+    </section>
+
+
+    <!-- 7. CONTACT SECTION -->
+    <section class="contact" id="contact">
+
+        <div>
+            <h2>Contact <span>Us</span></h2>
+
+            <p>Have any queries? Feel free to reach us!</p>
+
+            <p>✉️ hello@bakebloom.in</p>
+            <p>☎️ +91 98765 43210</p>
+
+            <p>
+                <a href="https://www.facebook.com/">Facebook</a> |
+                <a href="https://www.instagram.com/">Instagram</a> |
+                <a href="https://www.youtube.com/">YouTube</a>
+            </p>
+        </div>
+
+        <form id="contactForm">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- 8. FOOTER -->
+    <footer>
+
+        <p>
+            © <span id="year"></span> BakeBloom.
+            All rights reserved.
+        </p>
+
+        <a href="#top">Back to Top ↑</a>
+
+    </footer>
+
+</body>
 </html>
